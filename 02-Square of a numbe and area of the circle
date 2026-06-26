@@ -1,0 +1,42 @@
+#include<iostream>
+using namespace std;
+main (){
+float radius;
+cout<<"Enter the radius- ";
+cin>>radius;
+float area = 3.1415*radius*radius;
+cout<<"Area of the Circle: ";
+cout<<area<<endl;
+}
+
+
+//Square of the number (take a number input)
+
+#include<iostream>
+using namespace std;
+int main(){
+int a;
+cout<<"Enter the value of a: ";
+cin>>a;
+int b;
+cout<<"Enter the value of b: ";
+cin>>b;
+int SquareA = a*a;
+int SquareB = b*b;
+cout<<"Square of A: ";
+cout<<SquareA<<endl;
+cout<<"Square of B: ";
+cout<<SquareB<<endl;
+}
+
+
+
+
+
+
+
+
+
+
+
+
